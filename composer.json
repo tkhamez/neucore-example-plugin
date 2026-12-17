@@ -5,7 +5,7 @@
     "license": "MIT",
     "require": {
         "php": "^8.1",
-        "tkhamez/neucore-plugin": "^6.1"
+        "tkhamez/neucore-plugin": "^6.4"
     },
     "config": {
         "platform": {

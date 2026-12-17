@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0c2283f19dc8d0a332c8351ec39269ed",
+    "content-hash": "7cdea6e801c7daf182788dec0641c2e3",
     "packages": [
         {
             "name": "psr/http-client",
@@ -322,16 +322,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v6.4.50",
+            "version": "v6.4.51",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "0dddc068a050ce2e3608506cd9def5396ee9c626"
+                "reference": "03b7e09c39210dd687d9091ebc291924944bc43d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/0dddc068a050ce2e3608506cd9def5396ee9c626",
-                "reference": "0dddc068a050ce2e3608506cd9def5396ee9c626",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/03b7e09c39210dd687d9091ebc291924944bc43d",
+                "reference": "03b7e09c39210dd687d9091ebc291924944bc43d",
                 "shasum": ""
             },
             "require": {
@@ -374,7 +374,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v6.4.50"
+                "source": "https://github.com/symfony/yaml/tree/v6.4.51"
             },
             "funding": [
                 {
@@ -394,21 +394,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T07:42:47+00:00",
-            "published-time": "2026-11-04T11:25:11+00:00"
+            "time": "2026-11-10T17:31:22+00:00",
+            "published-time": "2026-11-25T09:19:55+00:00"
         },
         {
             "name": "tkhamez/neucore-plugin",
-            "version": "6.3.0",
+            "version": "6.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tkhamez/neucore-plugin.git",
-                "reference": "391cd734353557b70be50b79724fce80553537b4"
+                "reference": "5096da4f208e3d0c21c9c45901e21a72b09efce9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tkhamez/neucore-plugin/zipball/391cd734353557b70be50b79724fce80553537b4",
-                "reference": "391cd734353557b70be50b79724fce80553537b4",
+                "url": "https://api.github.com/repos/tkhamez/neucore-plugin/zipball/5096da4f208e3d0c21c9c45901e21a72b09efce9",
+                "reference": "5096da4f208e3d0c21c9c45901e21a72b09efce9",
                 "shasum": ""
             },
             "require": {
@@ -437,10 +437,10 @@
             "description": "Necessary classes to write a Neucore plugin.",
             "support": {
                 "issues": "https://github.com/tkhamez/neucore-plugin/issues",
-                "source": "https://github.com/tkhamez/neucore-plugin/tree/6.3.0"
+                "source": "https://github.com/tkhamez/neucore-plugin/tree/6.4.0"
             },
-            "time": "2026-11-21T10:15:42+00:00",
-            "published-time": "2026-11-21T10:16:23+00:00"
+            "time": "2026-12-17T16:19:48+00:00",
+            "published-time": "2026-12-17T16:20:06+00:00"
         }
     ],
     "packages-dev": [],
